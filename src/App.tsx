@@ -61,7 +61,7 @@ function App() {
 
     try {
       // REPLACE WITH YOUR URL
-      const response = await fetch(`${import.meta.env.VITE_API_URL}/projects/${id}`, {
+      await fetch(`${import.meta.env.VITE_API_URL}/projects/${id}`, {
         method: 'DELETE',
         headers: {
           'x-api-key': 'SuperSecureKey2026!' // Don't forget the API key if your backend requires it
