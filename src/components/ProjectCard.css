@@ -1,0 +1,16 @@
+/* src/components/ProjectCard.css */
+.project-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 10px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 300px;
+    color: #333; /* Dark text */
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #000;
+}
